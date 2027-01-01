@@ -8,7 +8,7 @@ body { background: var(--bg); color: var(--ink); font: 17px/1.5 Figtree, system-
 a { color: inherit; text-underline-offset: .2em; }
 img { display: block; max-width: 100%; height: auto; }
 :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 8px; }
-h1, h2 { line-height: 1.1; letter-spacing: -.03em; text-wrap: balance; }
+h1, h2, h3 { line-height: 1.1; letter-spacing: -.03em; text-wrap: balance; }
 p { color: var(--soft); text-wrap: pretty; }
 
 header { display: flex; align-items: center; justify-content: space-between; min-height: 44px; }
@@ -26,14 +26,16 @@ main { flex: 1; }
 .yo h1, .top h1 { margin-top: 24px; font-size: clamp(38px, 8vw, 60px); font-weight: 800; letter-spacing: -.045em; }
 .yo p, .top p { margin: 8px auto 0; font-size: 20px; max-width: 46ch; }
 
+.grupo { margin-bottom: 14px; font-size: 28px; }
+.apps + .grupo { margin-top: 48px; }
 .apps { list-style: none; padding: 0; border-bottom: 1px solid var(--line); }
 .apps li { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 20px; padding-block: 22px; border-top: 1px solid var(--line); }
 .apps img { width: 64px; }
 .apps li > div { flex: 1 1 200px; }
-.apps h2 { font-size: 23px; }
-.apps h2 a { text-decoration: none; }
-.apps h2 a::after { content: ""; position: absolute; inset: 0; }
-.apps li:hover h2 { color: var(--duck); }
+.apps h3 { font-size: 23px; }
+.apps h3 a { text-decoration: none; }
+.apps h3 a::after { content: ""; position: absolute; inset: 0; }
+.apps li:hover h3 { color: var(--duck); }
 .apps p { margin-top: 3px; }
 /* En el móvil el botón baja y se alinea con el texto, no con el icono. */
 @media (max-width: 520px) { .apps li > div { flex-basis: calc(100% - 84px); } .apps .btn { margin-left: 84px; } }
