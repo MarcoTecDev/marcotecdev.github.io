@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-es="MarcoTecDev: aplicaciones y webs" data-en="MarcoTecDev: apps and websites">MarcoTecDev: aplicaciones y webs</title>
+<meta name="description" content="Las aplicaciones y webs de MarcoTecDev: qué hacen y dónde descargarlas.">
+<meta property="og:title" content="MarcoTecDev">
+<meta property="og:description" content="Mis aplicaciones y webs, con su descarga.">
+<meta property="og:image" content="https://marcotecdev.github.io/img/marco.png">
+<link rel="icon" href="img/marco.png">
+<link rel="preload" href="fuentes/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script src="web.js"></script>
+</head>
+<body>
+<header class="top">
+  <a href="./"><img src="img/marco.webp" alt="" width="36" height="36">MarcoTecDev</a>
+  <div role="group" aria-label="Idioma / Language"><button data-lang="es" aria-label="Español">ES</button><button data-lang="en" aria-label="English">EN</button></div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>MarcoTecDev<svg viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 98C90 98 90 8 180 8S290 74 400 52"/></svg></h1>
+    <p><span lang="es">Todas mis aplicaciones, en un solo sitio.</span><span lang="en">All my apps, in one place.</span></p>
+  </section>
+
+  <!-- Para añadir una aplicación: copia un <li> y cambia enlace, imagen (1920 px de ancho) y textos. -->
+  <section class="list">
+    <h2><span lang="es">Aplicaciones</span><span lang="en">Apps</span></h2>
+    <ul>
+      <li data-repo="creature-journey">
+        <div class="shot" style="view-transition-name:creature-journey"><img lang="es" src="img/creature-journey-es.webp" width="1920" height="1146" alt="Resumen de una partida en Creature Journey"><img lang="en" src="img/creature-journey-en.webp" width="1920" height="1146" alt="A playthrough summary in Creature Journey"></div>
+        <div>
+          <h3><a href="creature-journey/">Creature Journey</a></h3>
+          <p lang="es">Guía y compañero de partida para Pokémon Negra, Blanca, Negra 2 y Blanca 2.</p>
+          <p lang="en">Guide and playthrough companion for Pokémon Black, White, Black 2 and White 2.</p>
+          <small>Windows · <span data-version>0.2.17</span> · <span lang="es">Gratis</span><span lang="en">Free</span></small>
+          <div class="btns"><a class="btn" data-file="Instalador" href="https://github.com/MarcoTecDev/creature-journey/releases/download/v0.2.17/CreatureJourney-Instalador-0.2.17.exe"><span lang="es">Descargar</span><span lang="en">Download</span></a><a class="btn alt" href="creature-journey/"><span lang="es">Ver más</span><span lang="en">See more</span></a></div>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="list">
+    <h2>Webs</h2>
+    <ul>
+      <li>
+        <div class="shot"><img src="img/revive-tech.webp" width="1920" height="1200" loading="lazy" alt=""></div>
+        <div>
+          <h3><a href="https://marcotecdev.github.io/revive-tech/">Revive Tech</a></h3>
+          <p lang="es">Reparación y mejora de ordenadores, consolas y móviles.</p>
+          <p lang="en">Computer, console and phone repairs and upgrades.</p>
+        </div>
+      </li>
+      <li>
+        <div class="shot"><img src="img/dizzy-studio.webp" width="1920" height="1200" loading="lazy" alt=""></div>
+        <div>
+          <h3><a href="https://marcotecdev.github.io/dizzy-studio/">Dizzy Studio</a></h3>
+          <p lang="es">Tienda online de una marca de ropa de punto.</p>
+          <p lang="en">Online store for a knitwear brand.</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<footer><span>© MarcoTecDev</span><a href="https://github.com/MarcoTecDev">GitHub</a><a href="https://x.com/AnimationMarco">X</a></footer>
+</body>
+</html>
