@@ -14,44 +14,34 @@
 <script src="web.js"></script>
 </head>
 <body>
-<header class="top">
-  <a href="./"><img src="img/marco.png" alt="" width="40" height="40">MarcoTecDev</a>
-  <div role="group" aria-label="Idioma / Language"><button data-lang="es" aria-label="Español">ES</button><button data-lang="en" aria-label="English">EN</button></div>
-</header>
+<header><div role="group" aria-label="Idioma / Language"><button data-lang="es" aria-label="Español">ES</button><button data-lang="en" aria-label="English">EN</button></div></header>
 
 <main>
-  <section class="hero">
-    <div>
-      <div>
-        <h1>MarcoTecDev</h1>
-        <p><span lang="es">Todas mis aplicaciones, en un solo sitio.</span><span lang="en">All my apps, in one place.</span></p>
-      </div>
-      <img src="img/pato.png" alt="" width="50" height="75">
-    </div>
-  </section>
+  <div class="yo">
+    <img src="img/pato.png" alt="" width="50" height="75">
+    <h1>MarcoTecDev</h1>
+    <p><span lang="es">Todas mis aplicaciones, en un solo sitio.</span><span lang="en">All my apps, in one place.</span></p>
+  </div>
 
   <!-- Para añadir una aplicación: copia un <li> y cambia icono, enlace y textos. -->
-  <section class="list">
-    <h2><span lang="es">Aplicaciones</span><span lang="en">Apps</span></h2>
-    <ul>
-      <li data-repo="creature-journey">
-        <img src="img/creature-journey.svg" alt="" width="88" height="88">
-        <h3><a href="creature-journey/">Creature Journey</a></h3>
-        <p lang="es">Guía y compañero de partida para Pokémon Negra, Blanca, Negra 2 y Blanca 2.</p>
-        <p lang="en">Guide and playthrough companion for Pokémon Black, White, Black 2 and White 2.</p>
-        <small>Windows · <span data-version>0.2.17</span> · <span lang="es">Gratis</span><span lang="en">Free</span></small>
-        <div class="btns"><a class="btn" data-file="Instalador" href="https://github.com/MarcoTecDev/creature-journey/releases/download/v0.2.17/CreatureJourney-Instalador-0.2.17.exe"><span lang="es">Descargar</span><span lang="en">Download</span></a><a class="btn alt" href="creature-journey/"><span lang="es">Ver más</span><span lang="en">See more</span></a></div>
-      </li>
-      <li>
-        <img src="img/wyveria-tools.webp" alt="" width="88" height="88">
-        <h3><a href="wyveria-tools/">Wyveria Tools</a></h3>
-        <p lang="es">Compañero de caza para Monster Hunter Wilds: monstruos, equipo, misiones y builds.</p>
-        <p lang="en">Hunting companion for Monster Hunter Wilds: monsters, gear, quests and builds.</p>
-        <small>Windows · <span lang="es">Todavía sin descarga</span><span lang="en">No download yet</span></small>
-        <div class="btns"><a class="btn alt" href="wyveria-tools/"><span lang="es">Ver más</span><span lang="en">See more</span></a></div>
-      </li>
-    </ul>
-  </section>
+  <ul class="apps">
+    <li data-repo="creature-journey">
+      <img src="img/creature-journey.svg" alt="" width="64" height="64">
+      <div>
+        <h2><a href="creature-journey/">Creature Journey</a></h2>
+        <p><span lang="es">Guía y compañero de partida para Pokémon de Nintendo DS.</span><span lang="en">Guide and playthrough companion for Pokémon on Nintendo DS.</span></p>
+      </div>
+      <a class="btn" data-file="Instalador" href="https://github.com/MarcoTecDev/creature-journey/releases/download/v0.2.17/CreatureJourney-Instalador-0.2.17.exe"><span lang="es">Descargar</span><span lang="en">Download</span></a>
+    </li>
+    <li>
+      <img src="img/wyveria-tools.webp" alt="" width="64" height="64">
+      <div>
+        <h2><a href="wyveria-tools/">Wyveria Tools</a></h2>
+        <p><span lang="es">Compañero de caza para Monster Hunter Wilds.</span><span lang="en">Hunting companion for Monster Hunter Wilds.</span></p>
+      </div>
+      <p><span lang="es">Aún sin descarga</span><span lang="en">No download yet</span></p>
+    </li>
+  </ul>
 </main>
 
 <footer><span>© MarcoTecDev</span><a href="https://github.com/MarcoTecDev">GitHub</a><a href="https://x.com/AnimationMarco">X</a></footer>
